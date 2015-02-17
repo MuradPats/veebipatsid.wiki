@@ -2,10 +2,10 @@
 Rakenduse koodirepositooriumi üles seadmine   
 Prototüüp   
 ***Etapp 2 (2n)	01.03***  
-Jooksvaltkontrollitavad (kokku 18 punkti):  
-/t (X)HTML kehtivus (1p/etapp)  
-/t CSS kehtivus (1p/etapp)  
-/t Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/etapp)  
+\t Jooksvaltkontrollitavad (kokku 18 punkti):  
+(X)HTML kehtivus (1p/etapp)  
+CSS kehtivus (1p/etapp)  
+Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (1p/etapp)  
 Projektiplaan  
 Rakenduse ülesseadmine testkeskkonda    
 ***Etapp 3 (2n)	15.03***  
