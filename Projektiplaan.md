@@ -1,10 +1,12 @@
 ## Tehnoloogiad ja kodeerimiskeeled
-blabla
+Veebirakenduste arendamisega pole keegi meist varasemalt tegelenud ja seetõttu otsustasime kasutada testkeskkonnana Tartu Ülikooli serverit. Projekti laeme serverisse üles Codeigniteriga. Kasutatavateks kodeerimiskeelteks on CSS ja HTML, millega samuti keegi meist varasemalt kokku puutunud pole. Andmebaasi jaoks kasutame MySQLi, sest seda õppisid kõik rühmaliikmed eelmisel aastal aine Andmebaasid käigus.
 ## Rollid meeskonnas
-* **Kuidas te näete et teie meeskonnas rollid jagunevad?** 
+* **Kuidas te näete, et teie meeskonnas rollid jagunevad?**
 * **Kes tegeleb millega meeskonnas?**
 * **Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt?**
+Henri pühendub välimusele, sest tal on soeng
 * **Kes on projekti juht? Või eksperimenteerite ilma juhita?**
+Projekti juht on rühma kõige kohusetundlikum liige - Sander Kulu.
 * **Kuidas jaotate ülesandeid?**
 Ülesanded jaotame 
 * **Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem?**
