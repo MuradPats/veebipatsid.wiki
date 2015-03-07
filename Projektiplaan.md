@@ -1,1 +1,2 @@
-JOUJOUJOU
+## Tehnoloogiad ja kodeerimiskeeled
+blabla
