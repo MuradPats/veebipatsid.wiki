@@ -1,5 +1,5 @@
 ## Tehnoloogiad ja kodeerimiskeeled
-Veebirakenduste arendamisega pole keegi meist varasemalt tegelenud ja seetõttu otsustasime kasutada testkeskkonnana Tartu Ülikooli serverit. Projekti laeme serverisse üles Codeigniteriga. Kasutatavateks kodeerimiskeelteks on CSS ja HTML, millega samuti keegi meist varasemalt kokku puutunud pole. Andmebaasi jaoks kasutame MySQLi, sest seda õppisid kõik rühmaliikmed eelmisel aastal aine Andmebaasid käigus.
+Veebirakenduste arendamisega pole keegi meist varasemalt tegelenud ja seetõttu otsustasime kasutada testkeskkonnana Tartu Ülikooli serverit. Projekti laeme serverisse üles Codeigniteriga. Kasutatavateks kodeerimiskeelteks on CSS ja HTML, millega samuti keegi meist varasemalt kokku puutunud pole, aga usume, et õpime kiirelt. Andmebaasi jaoks kasutame MySQLi, sest seda õppisid kõik rühmaliikmed eelmisel aastal aine Andmebaasid käigus.
 ## Rollid meeskonnas
 * **Kuidas te näete, et teie meeskonnas rollid jagunevad?**
 * **Kes tegeleb millega meeskonnas?**
