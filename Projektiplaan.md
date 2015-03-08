@@ -14,17 +14,17 @@ Võimaluse korral tuleme kindlasti kokku, eelistatult nädala sees, kuid vajadus
 
 ***
 
-**Etapp 1 - Tähtaeg - 21.02**  
+**Etapp 1 - Tähtaeg - 21.02**  2p
 * Prototüüp 19.02 - 1p **TEHTUD**
 * Github 19.02 - 1p **TEHTUD**    
 
-**Etapp 2 - Tähtaeg - 09.03**  
+**Etapp 2 - Tähtaeg - 09.03**  5p
 * Projektiplaan 08.03 - 1p **TEHTUD**
 * Rakenduse ülesseadmine testkeskkonda 07.03 - 1p **TEHTUD**   
 * Kujundus, sisu ja loogika on eraldatud 07.03 - 1p **TEHTUD**  
 * HTML ja CSS valiidsus 07.03 - 2p **TEHTUD**    
 
-**Etapp 3 - Tähtaeg - 23.03** 
+**Etapp 3 - Tähtaeg - 23.03** 9p
 * Kujundus, sisu ja loogika on eraldatud 22.03 - 1p **?**  
 * Andmete salvestamine andmebaasi 22.03 - 1.2p **?**
 * Andmebaasi andmete esitamine (sh. JOIN lause) 22.03 - 1.2p **?**
@@ -33,7 +33,7 @@ Võimaluse korral tuleme kindlasti kokku, eelistatult nädala sees, kuid vajadus
 * Andmete surumine 22.03 - 1.2p **?**
 * HTML ja CSS valiidsus 22.03 - 2p **?**     
 
-**Etapp 4 - Tähtaeg - 06.04**  
+**Etapp 4 - Tähtaeg - 06.04**  10p
 * Kujundus, sisu ja loogika on eraldatud 05.04 - 1p **?**  
 * HTML ja CSS valiidsus 05.04 - 2p **?**
 * Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) 05.04 - 1p **?**
@@ -42,22 +42,19 @@ Võimaluse korral tuleme kindlasti kokku, eelistatult nädala sees, kuid vajadus
 * Päringute arvu ja mahu piiramine 05.04 - 1p **?**
 * AJAX viited (bookmarks) 05.04 - 1p **?**
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna 05.04 - 1p **?**
-* Autoriseerimine 05.04 - 1p **?**
+* Autoriseerimine 05.04 - 1p **?**   
 
-* Javascript 05.04 - **?**  
-* AJAX 05.04 - **?**    
-
-**Etapp 5 - Tähtaeg - 20.04**
+**Etapp 5 - Tähtaeg - 20.04** 3p
 * Kujundus, sisu ja loogika on eraldatud 19.04 - 1p **?**  
 * HTML ja CSS valiidsus 19.04 - 2p **?**  
 
-**Etapp 6 - Tähtaeg - 04.05**  
+**Etapp 6 - Tähtaeg - 04.05** 5p
 * Kujundus, sisu ja loogika on eraldatud 03.05 - 1p **?**  
 * HTML ja CSS valiidsus 03.05 - 2p **?**
 * Automaattestid 03.05 - 1p **?**  
 * Jõudlustestid 03.05 - 1p **?**    
 
-**Etapp 7 - Tähtaeg - 18.05**  
+**Etapp 7 - Tähtaeg - 18.05** 16p
 * Kujundus, sisu ja loogika on eraldatud 17.05 - 1p **?**  
 * HTML ja CSS valiidsus 17.05 - 2p **?**
 * Veebilehitsejate tugi 17.05 - 2p **?**
@@ -67,4 +64,5 @@ Võimaluse korral tuleme kindlasti kokku, eelistatult nädala sees, kuid vajadus
 * URI-de korrektne kasutamine 17.05 - 1p **?**
 * Funktsionaalsusest realiseeritud järgmine 20% 17.05 - 5p **?**
 
+*Kokku: 50p
 ***
