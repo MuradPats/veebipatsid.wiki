@@ -64,6 +64,6 @@ Võimaluse korral tuleme kindlasti kokku, eelistatult nädala sees, kuid vajadus
 * URI-de korrektne kasutamine 17.05 - 1p **?**
 * Funktsionaalsusest realiseeritud järgmine 20% 17.05 - 5p **?**
 
-**Kokku: 50p
+**Kokku: 50p**
 
 ***
