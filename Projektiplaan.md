@@ -1,16 +1,14 @@
 ## Tehnoloogiad ja kodeerimiskeeled
 Veebirakenduste arendamisega pole keegi meist varasemalt tegelenud ja seetõttu otsustasime kasutada testkeskkonnana Tartu Ülikooli serverit. Projekti laeme serverisse üles Codeigniteriga. Kasutatavateks kodeerimiskeelteks on CSS ja HTML, millega samuti keegi meist varasemalt kokku puutunud pole, aga usume, et õpime kiirelt. Andmebaasi jaoks kasutame MySQLi, sest seda õppisid kõik rühmaliikmed eelmisel aastal aine Andmebaasid käigus.
 ## Rollid meeskonnas
-* **Kuidas te näete, et teie meeskonnas rollid jagunevad?**
-* **Kes tegeleb millega meeskonnas?**
+* **Kuidas te näete, et teie meeskonnas rollid jagunevad? Kes tegeleb millega meeskonnas? Kuidas jaotate ülesandeid?**
+Konkreetseid rolle pole plaanis jaotada, sest kõigi rühmaliikmete teadmistepagas ja oskused on üsna võrdsed. Töö käigus jagame ära, kes mida teeb nii, et kõigil umbes sama palju tööd. Vajaduse korral aitame üksteist nõu ja jõuga. Sellisel viisil töötades usume, et õpime kõige paremini, kuna kõik saavad kõigega mingil määral tegeleda.
 * **Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt?**
-Henri pühendub välimusele, sest tal on soeng
+Esialgu plaanime võrdselt teha, kuid töö käigus võib-olla jaguneb iseenesest kellelegi rohkem üht või teist poolt tööst.
 * **Kes on projekti juht? Või eksperimenteerite ilma juhita?**
 Projekti juht on rühma kõige kohusetundlikum liige - Sander Kulu.
-* **Kuidas jaotate ülesandeid?**
-Ülesanded jaotame 
 * **Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem?**
-Aega saame panustada kõik võrdselt, sest tunniplaan on kõigil kolmel rühmaliikmel põhimõtteliselt sama. Lõpu poole peaks olema kõigil sama palju aega kui alguspoolelgi.
+Aega saame panustada kõik võrdselt, sest tunniplaan on kõigil kolmel rühmaliikmel põhimõtteliselt sama. Lõpu poole peaks olema kõigil sama palju aega kui alguspoolelgi. Kõik tööd plaanime loomulikult esitada õigeaegselt, et mitte punkte kaotada. Samuti üritame töödega lõpetada päeva-kaks enne tähtaega, et viimasel päeval tegemisega kiirustamiseks ei läheks.
 * **Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?**
 Võimaluse korral tuleme kindlasti kokku, eelistatult nädala sees, kuid vajaduse korral ka nädalavahetusel. Kui kokku tulla pole võimalik, siis tegeleme projekti arendamisega Skype vahendusel.
 
