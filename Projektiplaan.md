@@ -65,4 +65,5 @@ Võimaluse korral tuleme kindlasti kokku, eelistatult nädala sees, kuid vajadus
 * Funktsionaalsusest realiseeritud järgmine 20% 17.05 - 5p **?**
 
 **Kokku: 50p
+
 ***
