@@ -15,28 +15,56 @@ Võimaluse korral tuleme kindlasti kokku, eelistatult nädala sees, kuid vajadus
 ***
 
 **Etapp 1 - Tähtaeg - 21.02**  
-* Prototüüp 19.02 - **TEHTUD**  
-* Github 19.02 - **TEHTUD**    
+* Prototüüp 19.02 - 1p **TEHTUD**
+* Github 19.02 - 1p **TEHTUD**    
 
-**Etapp 2 - Tähtaeg - 7.03**  
-* Projektiplaan 5.03 - **TEGEMISEL**
-* Rakenduse ülesseadmine testkeskkonda 5.03 - **TEGEMISEL**   
-* HTML lehed 5.03 - **TEGEMISEL**  
-* CSS 5.03 - **TEGEMISEL**    
+**Etapp 2 - Tähtaeg - 09.03**  
+* Projektiplaan 08.03 - 1p **TEHTUD**
+* Rakenduse ülesseadmine testkeskkonda 07.03 - 1p **TEHTUD**   
+* Kujundus, sisu ja loogika on eraldatud 07.03 - 1p **TEHTUD**  
+* HTML ja CSS valiidsus 07.03 - 2p **TEHTUD**    
 
-**Etapp 3 - Tähtaeg - 21.03**  
-* Andmebaas 17.03 - **?**    
+**Etapp 3 - Tähtaeg - 23.03** 
+* Kujundus, sisu ja loogika on eraldatud 22.03 - 1p **?**  
+* Andmete salvestamine andmebaasi 22.03 - 1.2p **?**
+* Andmebaasi andmete esitamine (sh. JOIN lause) 22.03 - 1.2p **?**
+* Agregeeritud andmete esitamine 22.03 - 1.2p **?**
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 22.03 - 1.2p **?**
+* Andmete surumine 22.03 - 1.2p **?**
+* HTML ja CSS valiidsus 22.03 - 2p **?**     
 
-**Etapp 4 - Tähtaeg - 4.04**  
-* Javascript 28.03 - **?**  
-* AJAX 28.03 - **?**    
+**Etapp 4 - Tähtaeg - 06.04**  
+* Kujundus, sisu ja loogika on eraldatud 05.04 - 1p **?**  
+* HTML ja CSS valiidsus 05.04 - 2p **?**
+* Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) 05.04 - 1p **?**
+* AJAX kasutamine 05.04 - 1p **?**
+* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 05.04 - 1p **?**
+* Päringute arvu ja mahu piiramine 05.04 - 1p **?**
+* AJAX viited (bookmarks) 05.04 - 1p **?**
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna 05.04 - 1p **?**
+* Autoriseerimine 05.04 - 1p **?**
 
-**Etapp 5 - Tähtaeg - 25.04**  
-**Etapp 6 - Tähtaeg - 9.05**  
-* Automaattestid 1.05 - **?**  
-* Jõudlustestid 1.05 - **?**    
+* Javascript 05.04 - **?**  
+* AJAX 05.04 - **?**    
 
-**Etapp 7 - Tähtaeg - 23.05**  
+**Etapp 5 - Tähtaeg - 20.04**
+* Kujundus, sisu ja loogika on eraldatud 19.04 - 1p **?**  
+* HTML ja CSS valiidsus 19.04 - 2p **?**  
 
-Proovime kõikide asjadega varem valmis saada, et jääks minimaalselt 1-2 päeva viimistlemiseks ja viimaste muudatuste tegemiseks.
+**Etapp 6 - Tähtaeg - 04.05**  
+* Kujundus, sisu ja loogika on eraldatud 03.05 - 1p **?**  
+* HTML ja CSS valiidsus 03.05 - 2p **?**
+* Automaattestid 03.05 - 1p **?**  
+* Jõudlustestid 03.05 - 1p **?**    
+
+**Etapp 7 - Tähtaeg - 18.05**  
+* Kujundus, sisu ja loogika on eraldatud 17.05 - 1p **?**  
+* HTML ja CSS valiidsus 17.05 - 2p **?**
+* Veebilehitsejate tugi 17.05 - 2p **?**
+* Aknasuuruste tugi 17.05 - 2p **?**
+* Veebilehitseja edasi-tagasi nuppude tugi 17.05 - 2p **?**
+* POST, GET, PUT, HEAD jt. käskude korrektne kasutamine 17.05 - 1p **?**
+* URI-de korrektne kasutamine 17.05 - 1p **?**
+* Funktsionaalsusest realiseeritud järgmine 20% 17.05 - 5p **?**
+
 ***
