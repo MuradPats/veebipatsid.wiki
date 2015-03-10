@@ -1,3 +1,3 @@
 * [Projektiplaan](https://github.com/MuradPats/veebipatsid/wiki/Projektiplaan)
-* [Etapp 2 tag](http://www.neti.ee)  
-* [Testkeskkond](https://patsid.cs.ut.ee/)    
+* [Etapp 2 tag](https://github.com/MuradPats/veebipatsid/tree/v1.0)  
+* [Testkeskkond](http://patsid.cs.ut.ee/)    
