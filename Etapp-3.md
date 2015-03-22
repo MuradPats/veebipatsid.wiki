@@ -1,7 +1,7 @@
 
 
 * [Projektiplaan](https://github.com/MuradPats/veebipatsid/wiki/Projektiplaan)  
-**Muudatused**  
+**Kolmanda etappi muudatused **  
 Kujundus, sisu ja loogika on eraldatud 22.03 - 1p ?  
 Andmete salvestamine andmebaasi 22.03 - 1.2p ?  
 Andmebaasi andmete esitamine (sh. JOIN lause) 22.03 - 1.2p ?  
