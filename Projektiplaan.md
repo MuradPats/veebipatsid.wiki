@@ -24,16 +24,16 @@ Võimaluse korral tuleme kindlasti kokku, eelistatult nädala sees, kuid vajadus
 * Kujundus, sisu ja loogika on eraldatud 07.03 - 1p **TEHTUD**  
 * HTML ja CSS valiidsus 07.03 - 2p **TEHTUD**    
 
-**Etapp 3 - Tähtaeg - 23.03** 9p
-* Kujundus, sisu ja loogika on eraldatud 22.03 - 1p **?**  
-* Andmete salvestamine andmebaasi 22.03 - 1.2p **?**
-* Andmebaasi andmete esitamine (sh. JOIN lause) 22.03 - 1.2p **?**
-* Agregeeritud andmete esitamine 22.03 - 1.2p **?**
-* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 22.03 - 1.2p **?**
-* Andmete surumine 22.03 - 1.2p **?**
-* HTML ja CSS valiidsus 22.03 - 2p **?**     
+**Etapp 3 - Tähtaeg - 23.03** 5.9p
+* Kujundus, sisu ja loogika on eraldatud 22.03 - 1p **TEHTUD**  
+* Andmete salvestamine andmebaasi 22.03 - 1.2p **TEHTUD**
+* Andmebaasi andmete esitamine (sh. JOIN lause) 22.03 - 0.9p **TEHTUD**
+* Agregeeritud andmete esitamine 22.03 - 0.9p **TEHTUD**
+* HTML ja CSS valiidsus 22.03 - 1.9p **TEHTUD**     
 
-**Etapp 4 - Tähtaeg - 06.04**  10p
+**Etapp 4 - Tähtaeg - 06.04**  12p
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 22.03 - 1p **?**
+* Andmete surumine 22.03 - 1p **?**
 * Kujundus, sisu ja loogika on eraldatud 05.04 - 1p **?**  
 * HTML ja CSS valiidsus 05.04 - 2p **?**
 * Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) 05.04 - 1p **?**
