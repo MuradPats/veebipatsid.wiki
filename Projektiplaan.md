@@ -36,12 +36,12 @@ Võimaluse korral tuleme kindlasti kokku, eelistatult nädala sees, kuid vajadus
 * Andmete surumine 22.03 - 1p **?**
 * AJAX viited (bookmarks) 05.04 - 1p **?**
 * AJAX kasutamine 05.04 - 1p **?**
-**T**
+* **T**
 * Kujundus, sisu ja loogika on eraldatud 05.04 - 1p **?**  
 * HTML ja CSS valiidsus 05.04 - 2p **?**
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 05.04 - 1p **?**
 * Päringute arvu ja mahu piiramine 05.04 - 1p **?**
-**T**
+* **T**
 * Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) 05.04 - 1p **?**
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna 05.04 - 1p **?**
 * Autoriseerimine 05.04 - 1p **?**   
