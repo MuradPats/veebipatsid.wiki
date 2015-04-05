@@ -1,6 +1,7 @@
 * [Projektiplaan](https://github.com/MuradPats/veebipatsid/wiki/Projektiplaan)  
 
-**Neljanda etappi muudatused**  
+**Neljanda etappi muudatused** 
+Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 22.03 - 1p ? 
 AJAX kasutamine 05.04 - 1p ?
 Kujundus, sisu ja loogika on eraldatud 05.04 - 1p ?  
 HTML ja CSS valiidsus 05.04 - 2p ?  
