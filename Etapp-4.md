@@ -1,10 +1,11 @@
 * [Projektiplaan](https://github.com/MuradPats/veebipatsid/wiki/Projektiplaan)  
-**Kolmanda etappi muudatused**  
-Kujundus, sisu ja loogika on eraldatud 22.03 - 1p ?  
-HTML ja CSS valiidsus 22.03 - 2p ?
-Andmete salvestamine andmebaasi 22.03 - 1.2p ?  
-Andmebaasi andmete esitamine (sh. JOIN lause) 22.03 - 1.2p ?  
-Agregeeritud andmete esitamine 22.03 - 1.2p ?  
-Ülejäänud ülesanded jäävad neljandaks etappiks
-* [Etapp 3 tag](https://github.com/MuradPats/veebipatsid/releases/tag/v3.etapp)  
+
+**Neljanda etappi muudatused**  
+AJAX kasutamine 05.04 - 1p ?
+Kujundus, sisu ja loogika on eraldatud 05.04 - 1p ?
+HTML ja CSS valiidsus 05.04 - 2p ?
+Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) 05.04 - 1p ?
+Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna 05.04 - 1p ?
+Ülejäänud ülesanded jäävad viiendaks etappiks
+* [Etapp 3 tag](https://github.com/MuradPats/veebipatsid/releases/tag/v4.etapp)  
 * [Testkeskkond](http://patsid.cs.ut.ee/)  
