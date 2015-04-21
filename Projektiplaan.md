@@ -39,7 +39,7 @@ Võimaluse korral tuleme kindlasti kokku, eelistatult nädala sees, kuid vajadus
 * AJAX kasutamine 05.04 - 1p **TEHTUD** (0,7)  
   
 
-**Etapp 5 - Tähtaeg - 26.04** 3p
+**Etapp 5 - Tähtaeg - 26.04** 9p
 * Andmete surumine 22.03 - 1p **?**
 * AJAX viited (bookmarks) 05.04 - 1p **?**
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 05.04 - 1p **?**
