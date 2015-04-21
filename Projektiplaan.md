@@ -32,11 +32,11 @@ Võimaluse korral tuleme kindlasti kokku, eelistatult nädala sees, kuid vajadus
 * HTML ja CSS valiidsus 22.03 - 1.9p **TEHTUD**     
 
 **Etapp 4 - Tähtaeg - 06.04**  5,7p  
-*Kujundus, sisu ja loogika on eraldatud 05.04 - 1p **TEHTUD**  
-*HTML ja CSS valiidsus 05.04 - 2p **TEHTUD**  
-*Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) 05.04 - 1p **TEHTUD**   
-*Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 22.03 - 1p **TEHTUD**   
-*AJAX kasutamine 05.04 - 1p **TEHTUD** (0,7)  
+* Kujundus, sisu ja loogika on eraldatud 05.04 - 1p **TEHTUD**  
+* HTML ja CSS valiidsus 05.04 - 2p **TEHTUD**  
+* Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...) 05.04 - 1p **TEHTUD**   
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele 22.03 - 1p **TEHTUD**   
+* AJAX kasutamine 05.04 - 1p **TEHTUD** (0,7)  
   
 
 **Etapp 5 - Tähtaeg - 26.04** 3p
