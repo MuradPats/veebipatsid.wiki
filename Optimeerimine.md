@@ -1,7 +1,7 @@
 # Optimeerimine  
 Pagespeed analüüs:
-* algne
-* pärast optimeerimnst
+* algne [Desktop](https://github.com/MuradPats/veebipatsid/blob/master/valimised/Algnedesk.png), [mobile](https://github.com/MuradPats/veebipatsid/blob/master/valimised/Algnemobile.png)  
+* pärast optimeerimnst [Desktop](https://github.com/MuradPats/veebipatsid/blob/master/valimised/Desktop%20l%C3%B5pp.png),[Mobile](https://github.com/MuradPats/veebipatsid/blob/master/valimised/mobile%20l%C3%B5pp.png)  
 
 Muuta tuli kuidas leht laadides .css ja javascript faile laeb. Kõige rohkem aitas mahukate piltide vähendamine. Vähendasime võimalikult palju HTML CSS ja javascript faile. htaccess faili sai muudetud, et enableda Leverage cahcing. Enablesime ka compressioni config failis(võib olla ajutiselt väljalülitatud, testimise ajal echome mõningaid asju).
 ## Andmemahud  
