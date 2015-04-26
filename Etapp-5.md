@@ -1,5 +1,4 @@
-* [Projektiplaan](https://github.com/MuradPats/veebipatsid/wiki/Projektiplaan)  
-**Kolmanda etappi muudatused**  
+* [Projektiplaan](https://github.com/MuradPats/veebipatsid/wiki/Projektiplaan)    
 Andmete surumine 22.03 - 1p ?  
 AJAX viited (bookmarks) 05.04 - 1p ?  
 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 05.04 - 1p ?  
