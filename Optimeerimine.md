@@ -21,9 +21,9 @@ css faili ei hakanud optimeerima, sest see vahetub hiljem täielikult välja
 PageSpeedi poolt pakutavad lahendused 
 Leverage browser caching- Tehtud  
 Optimize images - Tehtud  
-Enable compression - Tehtud  
-Minify CSS - Tehtud  
-Minify HTML - Tehtud  
+Enable compression - hetke versioonile ei sobi sest kandidaatide leht echob sõnumi kui kasutaja pole sisse logitud
+Minify CSS - Tehtud
+Minify HTML - Tehtud  minify - kustutasime tage, whitespace ja kommentaare seal kus neid vaja ei olnud
 Minify Javascript - Tehtud  
 Optimize CSS Delivery: Ei sobi meile, sest css tuleks eraldi failis hoida et validaatori testid läbida.  
 tools.pingdom näitab probleemiks redirectimisi. Siin on tegu facebooki sisselogimisega  
