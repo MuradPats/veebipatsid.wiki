@@ -24,6 +24,6 @@ Optimize images - Tehtud
 Enable compression - Tehtud  
 Minify CSS - Tehtud  
 Minify HTML - Tehtud  
-Minify Javascript - Tehtud
+Minify Javascript - Tehtud  
 Optimize CSS Delivery: peale optimiseerimist ei läbinud validatori teste seega jätsime välja  
-tools.pingdom näitab probleemiks redirectimisi. Siin on tegu facebooki sisselogimisega
+tools.pingdom näitab probleemiks redirectimisi. Siin on tegu facebooki sisselogimisega  
