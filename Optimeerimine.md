@@ -15,8 +15,8 @@ Object type Size (bytes):Download @ 56K (seconds):Download @ T1 (seconds)
 HTML:	    1837	:0.57	:0.21  
 HTML Images: 6322	:1.46	:0.23  
 CSS:	1248	:0.45	:0.21  
-css faili ei hakanud optimeerima, sest see vahetub hiljem täielikult välja
-PageSpeedi poolt pakutavad lahendused:  
+css faili ei hakanud optimeerima, sest see vahetub hiljem täielikult välja  
+## PageSpeedi poolt pakutavad lahendused
 Leverage browser caching- Tehtud  
 Optimize images - Tehtud  
 Enable compression - Tehtud  
