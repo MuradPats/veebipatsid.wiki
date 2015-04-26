@@ -3,7 +3,7 @@
 * * algne
 * * pärast optimeerimnst
 
-Muuta tuli kuidas leht laadides .css ja javascript faile laeb. Kõige rohkem aitas mahukate piltide vähendamine. Vähendasime võimalikult palju HTML CSS ja javascript faile. htaccess faili sai muudetud, et enableda Leverage cahcing(cahce tekib aga pagespeed ikka pakub seda??).
+Muuta tuli kuidas leht laadides .css ja javascript faile laeb. Kõige rohkem aitas mahukate piltide vähendamine. Vähendasime võimalikult palju HTML CSS ja javascript faile. htaccess faili sai muudetud, et enableda Leverage cahcing. Enablesime ka compressioni config failis(võib olla ajutiselt väljalülitatud, testimise ajal echome mõningaid asju).
 ## Andmemahud  
 * algne  
 Object type Size (bytes):Download @ 56K (seconds):Download @ T1 (seconds)
@@ -17,6 +17,11 @@ HTML Images: 6322	:1.46	:0.23
 CSS:	1248	:0.45	:0.21  
 css faili ei hakanud optimeerima, sest see vahetub hiljem täielikult välja
 PageSpeedi poolt pakutavad lahendused:  
-
-
-tools.pingdom näitab probleemiks redirectimisi. Siin on tegu jällegi facebooki sisselogimisega
+Leverage browser caching- Tehtud  
+Optimize images - Tehtud  
+Enable compression - Tehtud  
+Minify CSS - Tehtud  
+Minify HTML - Tehtud  
+Minify Javascript - Tehtud
+Optimize CSS Delivery: peale optimiseerimist ei läbinud validatori teste seega jätsime välja  
+tools.pingdom näitab probleemiks redirectimisi. Siin on tegu facebooki sisselogimisega
