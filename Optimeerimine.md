@@ -1,0 +1,22 @@
+# Optimeerimine  
+*Pagespeed analüüs:
+* * algne
+* * pärast optimeerimnst
+
+Muuta tuli kuidas leht laadides .css ja javascript faile laeb. Kõige rohkem aitas mahukate piltide vähendamine. Vähendasime võimalikult palju HTML CSS ja javascript faile. htaccess faili sai muudetud, et enableda Leverage cahcing(cahce tekib aga pagespeed ikka pakub seda??).
+## Andmemahud  
+* algne  
+Object type Size (bytes):Download @ 56K (seconds):Download @ T1 (seconds)
+HTML:	    4541	:1.11	:0.22
+HTML Images: 6322	:1.46	:0.23
+CSS:	1248	: 0.45	:0.21
+* pärast optimeerimist
+Object type Size (bytes):Download @ 56K (seconds):Download @ T1 (seconds)
+HTML:	    1837	:0.57	:0.21
+HTML Images: 6322	:1.46	:0.23
+CSS:	1248	:0.45	:0.21
+
+PageSpeedi poolt pakutavad lahendused:  
+
+
+tools.pingdom näitab probleemiks redirectimisi. Siin on tegu jällegi facebooki sisselogimisega
