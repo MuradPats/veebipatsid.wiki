@@ -1,7 +1,7 @@
 # Optimeerimine  
-*Pagespeed analüüs:
-* * algne
-* * pärast optimeerimnst
+Pagespeed analüüs:
+* algne
+* pärast optimeerimnst
 
 Muuta tuli kuidas leht laadides .css ja javascript faile laeb. Kõige rohkem aitas mahukate piltide vähendamine. Vähendasime võimalikult palju HTML CSS ja javascript faile. htaccess faili sai muudetud, et enableda Leverage cahcing. Enablesime ka compressioni config failis(võib olla ajutiselt väljalülitatud, testimise ajal echome mõningaid asju).
 ## Andmemahud  
@@ -16,7 +16,7 @@ HTML:	    1837	:0.57	:0.21
 HTML Images: 6322	:1.46	:0.23  
 CSS:	1248	:0.45	:0.21  
 css faili ei hakanud optimeerima, sest see vahetub hiljem täielikult välja  
-## PageSpeedi poolt pakutavad lahendused
+### ## PageSpeedi poolt pakutavad lahendused
 Leverage browser caching- Tehtud  
 Optimize images - Tehtud  
 Enable compression - Tehtud  
