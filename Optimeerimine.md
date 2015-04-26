@@ -25,5 +25,5 @@ Enable compression - Tehtud
 Minify CSS - Tehtud  
 Minify HTML - Tehtud  
 Minify Javascript - Tehtud  
-Optimize CSS Delivery: peale optimiseerimist ei läbinud validatori teste seega jätsime välja  
+Optimize CSS Delivery: Ei sobi meile, sest css tuleks eraldi failis hoida et validaatori testid läbida. 
 tools.pingdom näitab probleemiks redirectimisi. Siin on tegu facebooki sisselogimisega  
