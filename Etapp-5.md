@@ -1,7 +1,6 @@
 * [Projektiplaan](https://github.com/MuradPats/veebipatsid/wiki/Projektiplaan)    
 Andmete surumine 22.03 - 1p ?  
 AJAX viited (bookmarks) 05.04 - 1p ?  
-Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 05.04 - 1p ?  
 Päringute arvu ja mahu piiramine([Optimeerimine](https://github.com/MuradPats/veebipatsid/wiki/Optimeerimine)) 05.04 - 1p ?  
 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna 05.04 - 1p ?  
 Autoriseerimine 05.04 - 1p ?  
