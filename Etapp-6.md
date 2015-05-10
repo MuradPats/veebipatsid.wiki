@@ -1,8 +1,8 @@
-* [Etapp 6 tag]()  
+* [Etapp 6 tag](https://github.com/MuradPats/veebipatsid/releases/tag/v6)  
 * [Testkeskkond](http://patsid.cs.ut.ee/) 
 * [Projektiplaan](https://github.com/MuradPats/veebipatsid/wiki/Projektiplaan)  
 Kujundus, sisu ja loogika on eraldatud 09.05 - 1p ?  
-HTML ja CSS valiidsus 09.05 - 2p ?  
+HTML ja CSS valiidsus 09.05 - 2p ?  validaator näitab kahtlaseid erroreid(kandidaadid.php ja avaleht.html) kandidaadid.php näitab et doctype deklareerimata, kuigi see on deklareeritud ja avaleht.html näitab et linkil ei ole hrefi kuigi see on järgmisel real olemas  
 Automaattestid 09.05 - 1p ?   
 Jõudlustestid 09.05 - 1p ?  
 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 0,6? avalehel on 3 linki mis javascriptiga toovad esile erineva teksti  
