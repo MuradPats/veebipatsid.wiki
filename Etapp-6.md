@@ -1,10 +1,12 @@
 * [Etapp 6 tag]()  
 * [Testkeskkond](http://patsid.cs.ut.ee/) 
 * [Projektiplaan](https://github.com/MuradPats/veebipatsid/wiki/Projektiplaan)  
-
-* [Jõudlustestid](https://github.com/MuradPats/veebipatsid/blob/master/valimised/Untitleddocument.pdf)
-* Automaattestid
-
+Kujundus, sisu ja loogika on eraldatud 09.05 - 1p ?  
+HTML ja CSS valiidsus 09.05 - 2p ?  
+Automaattestid 09.05 - 1p ? 
+Jõudlustestid 09.05 - 1p ?  
+* [Jõudlustestid](https://github.com/MuradPats/veebipatsid/blob/master/valimised/Untitleddocument.pdf)  
+* Automaattestid  
 Tegime automaattestid Selenium IDE 2.9.0 Firefox plugin-iga. Pildid testidest ja testi kood 
 on [SIIN](https://github.com/MuradPats/veebipatsid/tree/master/valimised/testid). 
 Automaattestide juures tuleb silmas pidada, et Autentimise testil tule testis ära muuta kasutajaandmed ning asendada need valiidsete facebook login andmetega. Hääletamise ja kandideerimise puhul on eeldatud et ollakse enne sisse loginud. Kui teste jooksutada kõik korraga, siis tuleks autentimise test panna kandideerimise ja hääletamise omast ette poole, siis on see tingimus täidetud. Hääletamise ning kandideerimise puhul ta kontrollib, kas vastavasse tabelisse tekkis üks rida juurde või mitte. Selle jaoks tuleb muuta, et ta kontrolliks tabelist rida, mille arvuks on juba olemasolevate ridade arv + 1.
