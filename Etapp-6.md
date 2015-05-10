@@ -2,7 +2,7 @@
 * [Testkeskkond](http://patsid.cs.ut.ee/) 
 * [Projektiplaan](https://github.com/MuradPats/veebipatsid/wiki/Projektiplaan)  
 
-* Jõudlustestid
+* [Jõudlustestid](https://github.com/MuradPats/veebipatsid/blob/master/valimised/Untitleddocument.pdf)
 * Automaattestid
 
 Tegime automaattestid Selenium IDE 2.9.0 Firefox plugin-iga. Pildid testidest ja testi kood 
