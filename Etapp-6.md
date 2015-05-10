@@ -3,7 +3,7 @@
 * [Projektiplaan](https://github.com/MuradPats/veebipatsid/wiki/Projektiplaan)  
 Kujundus, sisu ja loogika on eraldatud 09.05 - 1p ?  
 HTML ja CSS valiidsus 09.05 - 2p ?  
-Automaattestid 09.05 - 1p ? 
+Automaattestid 09.05 - 1p ?   
 Jõudlustestid 09.05 - 1p ?  
 * [Jõudlustestid](https://github.com/MuradPats/veebipatsid/blob/master/valimised/Untitleddocument.pdf)  
 * Automaattestid  
