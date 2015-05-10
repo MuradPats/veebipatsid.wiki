@@ -5,6 +5,7 @@ Kujundus, sisu ja loogika on eraldatud 09.05 - 1p ?
 HTML ja CSS valiidsus 09.05 - 2p ?  
 Automaattestid 09.05 - 1p ?   
 Jõudlustestid 09.05 - 1p ?  
+Võrguühenduseta kasutatav vähemalt osa funktsionaalsust 0,6? avalehel on 3 linki mis javascriptiga toovad esile erineva teksti  
 * [Jõudlustestid](https://github.com/MuradPats/veebipatsid/blob/master/valimised/Untitleddocument.pdf)  
 * Automaattestid  
 Tegime automaattestid Selenium IDE 2.9.0 Firefox plugin-iga. Pildid testidest ja testi kood 
