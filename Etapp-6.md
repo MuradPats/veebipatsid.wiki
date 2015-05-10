@@ -7,4 +7,4 @@
 
 Tegime automaattestid Selenium IDE 2.9.0 Firefox plugin-iga. Pildid testidest ja testi kood 
 on [SIIN](https://github.com/MuradPats/veebipatsid/tree/master/valimised/testid). 
-Automaattestide juures tuleb silmas pidada, et Autentimise testil tule testis ära muuta kasutajaandmed ning asendada need valiidsete facebook login andmetega. Hääletamise ja kandideerimise puhul on eeldatud et ollakse enne sisse loginud. Kui teste jooksutada kõik korraga, siis tuleks autentimise test panna kandideerimise ja hääletamise omast ette poole, siis on see tingimus täidetud. 
+Automaattestide juures tuleb silmas pidada, et Autentimise testil tule testis ära muuta kasutajaandmed ning asendada need valiidsete facebook login andmetega. Hääletamise ja kandideerimise puhul on eeldatud et ollakse enne sisse loginud. Kui teste jooksutada kõik korraga, siis tuleks autentimise test panna kandideerimise ja hääletamise omast ette poole, siis on see tingimus täidetud. Hääletamise ning kandideerimise puhul ta kontrollib, kas vastavasse tabelisse tekkis üks rida juurde või mitte. Selle jaoks tuleb muuta, et ta kontrolliks tabelist rida, mille arvuks on juba olemasolevate ridade arv + 1.
