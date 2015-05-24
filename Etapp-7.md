@@ -1,5 +1,6 @@
 # Etapp 7 - Tähtaeg - 24.05 16p  
   
+[tag](https://github.com/MuradPats/veebipatsid/releases/tag/etap7)  
 Kujundus, sisu ja loogika on eraldatud 23.05 - 1p ?  
 HTML ja CSS valiidsus 23.05 - 2p ? 
 kandidaatide lehel näitab checker errorit et doctype on delkareerimata kuigi see on deklareeritud   
