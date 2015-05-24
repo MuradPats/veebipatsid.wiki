@@ -9,3 +9,12 @@ Veebilehitseja edasi-tagasi nuppude tugi 23.05 - 2p ?
 POST, GET, PUT, HEAD jt. käskude korrektne kasutamine 23.05 - 1p ?  
 URI-de korrektne kasutamine 23.05 - 1p ?  
 Funktsionaalsusest realiseeritud järgmine 20% 23.05 - 5p ?  
+
+POST, GET, PUT, HEAD jt. käskude korrektne kasutamine:
+Peamiselt oleme kasutanud POST ja GET käske, et erinevate php failide vahel muutujaid jagada. Töötavad kõik korrektselt.
+
+Veebilehitseja edasi-tagasi nuppude tugi:
+Rakenduses saab navigeerida ka edasi ja tagasi nuppudega, niiet see funktsionaalsus on toetatud. Küll aga võib esineda väikseid probleeme mõningate AJAXI muudatustega.
+
+
+
